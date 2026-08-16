@@ -1,0 +1,168 @@
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f8fa;
+    color: #212529;
+}
+
+
+/* =====================================
+   HERO (mismo fondo sólido que usamos
+   en la autobiografía, sin depender de
+   imágenes externas)
+===================================== */
+
+.imagen-fondo {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e293b 50%,
+                    #334155
+            );
+}
+
+.imagen-fondo-contenido {
+    max-width: 850px;
+    padding: 50px 20px;
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   ENCABEZADO DE SECCIONES
+===================================== */
+
+.encabezado-pagina {
+    background:
+            linear-gradient(
+                    135deg,
+                    #111827,
+                    #374151
+            );
+    color: white;
+}
+
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.tarjeta {
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.15);
+}
+
+
+/* =====================================
+   PERFIL
+===================================== */
+
+.tarjeta-perfil {
+    min-height: 320px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #1f2937, #111827);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+}
+
+
+/* =====================================
+   EVIDENCIAS (tarjetas de meta reutilizadas)
+===================================== */
+
+.tarjeta-meta {
+    padding: 30px;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-meta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.15);
+}
+
+.tarjeta-meta i {
+    color: #8a5a00;
+}
+
+.tarjeta-meta .badge {
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   FRASE / DESTACADO
+===================================== */
+
+.frase-destacada {
+    background-color: #fff3cd;
+    border: 1px solid #ffe69c;
+}
+
+
+/* =====================================
+   VIDEO PLACEHOLDER
+===================================== */
+
+.video-placeholder {
+    border: 2px dashed #ced4da;
+    border-radius: 16px;
+    background-color: #f8f9fa;
+    min-height: 260px;
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.btn {
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .imagen-fondo {
+        min-height: 50vh;
+    }
+
+    .imagen-fondo-contenido {
+        padding: 35px 15px;
+    }
+
+    .imagen-fondo-contenido h1 {
+        font-size: 2.2rem;
+    }
+
+}
